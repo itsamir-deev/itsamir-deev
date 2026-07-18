@@ -1,7 +1,7 @@
-<h1 align="center">Hi 👋, I'm amir</h1>
+<h1 align="center">Hi 👋, I'm Amir</h1>
 <h3 align="center">machine learning and computer vision enthusiast</h3>
 
-- 🔭 I’m currently working on **AR jewelry try_on system**
+- 🔭 I’m currently working on **AR jewelry try-on system**
 
 - 📫 How to reach me **amiryaqoob1313@gmail.com**
 
